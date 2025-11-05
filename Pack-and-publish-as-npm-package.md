@@ -1,1 +1,4 @@
-## wasm-pack
+- Prerequisite
+- folder structure
+- vite
+- optimization
